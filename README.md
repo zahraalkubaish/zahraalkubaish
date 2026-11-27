@@ -3,7 +3,7 @@
 **Information Technology Student · King Saud University**  
 Networks and Internet of Things Engineering (NIN)
 
-[LinkedIn](https://www.linkedin.com/in/zahra-alkubaish-773096317) · Riyadh, Saudi Arabia
+[LinkedIn](https://www.linkedin.com/in/zahraalkubaish) · Riyadh, Saudi Arabia
 
 ## About me
 
